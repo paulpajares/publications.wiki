@@ -6,6 +6,7 @@ https://www.trendmicro.com/en_vn/research/23/e/lemon-group-cybercriminal-busines
 Black Hat Asia 2023 https://www.blackhat.com/asia-23/briefings/schedule/speakers.html#paul-pajares-45273
 https://www.trendmicro.com/en_za/research/23/f/an-overview-of-the-trigona-ransomware.html
 https://www.trendmicro.com/en_za/research/23/i/revisiting-16shop-phishing-kit-trend-interpol-partnership.html
+UNODC Panelist Recording: https://www.facebook.com/watch/live/?ref=watch_permalink&v=504482508524276  
 
 2022
 https://www.marketscreener.com/quote/stock/TREND-MICRO-6492622/news/Trend-Micro-Comprehensive-Traceability-for-Android-Supply-Chain-Security-42125149/

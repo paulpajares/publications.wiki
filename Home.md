@@ -1,5 +1,17 @@
 Welcome to my publications.
 
+
+2024
+How Authentication and API Vulnerabilities Undermine Fleet Management Systems
+https://vicone.com/blog/how-authentication-and-api-vulnerabilities-undermine-fleet-management-systems
+The Ripple Effect of Ransomware Attacks on the Automotive Supply Chain
+https://vicone.com/blog/the-ripple-effect-of-ransomware-attacks-on-the-automotive-supply-chain
+Securing the Automotive Supply Chain: Lessons From the Ransomware Attack on a Car Dealership Software Provider
+https://vicone.com/blog/securing-the-automotive-supply-chain-lessons-from-the-ransomware-attack-on-a-car-dealership-software-provider
+How to Avoid Source Code Breaches: Lessons From the Mercedes-Benz GitHub Token Leak
+https://vicone.com/blog/how-to-avoid-source-code-breaches-lessons-from-the-mercedes-benz-github-token-leak
+
+
 2023
 https://www.trendmicro.com/en_th/research/23/a/vice-society-ransomware-group-targets-manufacturing-companies.html
 https://www.trendmicro.com/en_vn/research/23/e/lemon-group-cybercriminal-businesses-built-on-preinfected-devices.html

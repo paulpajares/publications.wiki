@@ -2,6 +2,7 @@ Welcome to my publications.<br/>
 
 Featured:<br/>
 GASA Summit: https://www.inside.com.tw/article/36575-paul-pajare-gasa<br/>
+https://blog.trendmicro.com.tw/?p=84957<br/>
 INTERPOL Trend Micro partnership: https://youtu.be/w9h1kLP_wdc<br/>
 
 2024<br/>

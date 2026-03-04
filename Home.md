@@ -1,8 +1,8 @@
 Welcome to my publications.
 
 Featured:
-GASA Summit: https://www.inside.com.tw/article/36575-paul-pajare-gasa</br>
-INTERPOL Trend Micro partnership: https://youtu.be/w9h1kLP_wdc
+GASA Summit: https://www.inside.com.tw/article/36575-paul-pajare-gasa<br/>
+INTERPOL Trend Micro partnership: https://youtu.be/w9h1kLP_wdc<br/>
 
 2024
 How Authentication and API Vulnerabilities Undermine Fleet Management Systems
